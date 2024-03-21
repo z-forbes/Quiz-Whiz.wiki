@@ -9,8 +9,6 @@ Files consist of questions separated by one blank line:
 ...
 ```
 
-
-# Question Types
 This program can create 6 different question types:
 
 - [Multiple Choice](#multiple-choice)
