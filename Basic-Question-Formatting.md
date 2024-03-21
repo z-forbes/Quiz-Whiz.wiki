@@ -99,7 +99,7 @@ These require numbers, not dashes, as bullets.
 2. cell
 ```
 
-### Complete Skeleton
+**Full Skeleton**
 ```
 # Question Title with [] some [] blanks [].
 optional question description
@@ -121,7 +121,7 @@ optional question description
 ```
 
 
-### Complete Skeleton
+**Full Skeleton**
 ```
 # Question Title
 optional question description
