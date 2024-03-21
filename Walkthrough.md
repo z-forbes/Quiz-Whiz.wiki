@@ -41,4 +41,4 @@ Rerun `python3 main.py docs/example_input.md --learn`. There should now be no wa
 ## 6. Access the output
 The program created a new file which can be imported to learn. Its filepath is `output/LEARN_example_input.txt`.
 
-It can be uploaded to Learn using their [https://help.blackboard.com/Learn/Instructor/Ultra/Tests_Pools_Surveys/Reuse_Questions/Upload_Questions](instructions).
+It can be uploaded to Learn using their [instructions](https://help.blackboard.com/Learn/Instructor/Ultra/Tests_Pools_Surveys/Reuse_Questions/Upload_Questions).
