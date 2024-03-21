@@ -57,7 +57,7 @@ Prevents colour from being outputted to the terminal.
 |---|
 
 Supresses all of the program's outputs apart from the last 'success' message:
-![example of program running with and without the quiet flag](quiet_example.png)
+![example of program running with and without the quiet flag](https://github.com/lewisforbes/Quiz-Whiz/blob/main/docs/images/quiet_example.png)
 
 ## Add/Remove Nums
 |optional, mutually exclusive|
