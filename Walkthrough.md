@@ -39,6 +39,6 @@ Rerun `python3 main.py docs/example_input.md --learn`. There should now be no wa
 <img src='https://github.com/lewisforbes/Quiz-Whiz/blob/main/docs/images/example_program_output2.png' width='60%'>
 
 ## 6. Access the output
-The file created by the program can be found in the `output` folder, and it's called `LEARN_example_input.txt`. It can be imported into Learn using these [upload instructions](https://help.blackboard.com/Learn/Instructor/Ultra/Tests_Pools_Surveys/Reuse_Questions/Upload_Questions). The output should look like [this file](LEARN_example_input.txt).
+The program created a new file which can be imported to learn. Its filepath is `output/LEARN_example_input.txt`.
 
-To change where the output is saved, use the `--output` flag. For example, including `--output to_upload` will save the output to the `to_upload` directory.
+It can be uploaded to Learn using their [https://help.blackboard.com/Learn/Instructor/Ultra/Tests_Pools_Surveys/Reuse_Questions/Upload_Questions](instructions).
