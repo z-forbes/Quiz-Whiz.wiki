@@ -5,7 +5,7 @@ Open the file `docs/example.md` (the file is within the `docs` folder). It shoul
 
 <img src='https://github.com/lewisforbes/Quiz-Whiz/blob/main/docs/images/example_input.png' width='50%'>
 
-This file contains quiz questions. When using the program, you will write your own file of this this format.
+This file contains quiz questions. When using the program, you will write your own file of this format.
 
 ## 2. Construct the command
 The basic command format is `python3 main.py InputFilepath --OutputType`. Because we are importing to Learn, we change `--OutputType` to `--learn`:
