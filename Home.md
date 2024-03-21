@@ -15,12 +15,9 @@ Summary:
 # Usage
 Users new to command line programs are recommended to complete the short [example usage walkthrough](docs/run_through.md).
 
-## Full Usage
-- [Question formatting](docs/basic_formatting.md)
-- [Advanced formatting (including properties)](docs/advanced_formatting.md)
-- [All `--settings`](docs/complete_usage.md)
+Full documentation is found in the sidebar.
 
-# Just browsing?
+## Example
 For those simply curious of the program's capabilities, here's an over
 At its simplist, the program is run through the command line as follows:
 
