@@ -1,5 +1,6 @@
-[← ← ←](../../../#installation)
-# Detailed Installation Instructions
+Follow the four steps below to install.
+
+
 ## 1. Ensure Python3 and Pip are installed.
 Run ``python3 --version``. If you get an "comand not found" error, [install Python3](https://www.python.org/) and ensure it's on Path.
 
