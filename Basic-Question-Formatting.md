@@ -22,10 +22,10 @@ This program can create 6 different question types:
 - [Essay](#essay-)
 
 -----------
-## <ins>Multiple Choice</ins> [(↑)](#question-types)
+## <ins>Multiple Choice</ins>
 In these questions, students are asked to select correct answers from a list. Although, there can be any number of *correct* answers, including zero, there must be at least 2 answers total for Learn to accept the question.
 
-### Basic Example
+**Basic Example**
 ```
 # Which of the following are programming languages?
 
@@ -34,7 +34,7 @@ In these questions, students are asked to select correct answers from a list. Al
 - Swahili
 - ^Haskell
 ```
-### Full Skeleton
+**Full Skeleton**
 ```
 # Question Title
 optional question description
@@ -48,18 +48,18 @@ second line of answer 3
 ```
 
 -----------
-## <ins>True/False</ins> [(↑)](#question-types)
+## <ins>True/False</ins>
 Although these can be equivalently expressed as multiple choice questions, they are more concisely written in as True/False questions. 
 The boolean answer is case-insensitive.
 
-### Basic Example
+**Basic Example**
 ```
 # Tracklocross is a cycling discipline.
 
 - True
 ```
 
-### Full Skeleton
+**Full Skeleton**
 ```
 # Question Title
 optional question description
@@ -68,10 +68,10 @@ optional question description
 ```
 
 -----------
-## <ins>Numeric</ins> [(↑)](#question-types)
+## <ins>Numeric</ins>
 These have a numerical answer and a threshold outlining what counts as a correct answer.
 
-### Basic Example
+**Basic Example**
 ```
 # How tall is is Mt. Everest in metres? (answers within 100m of correct height accepted)
 
@@ -79,7 +79,7 @@ These have a numerical answer and a threshold outlining what counts as a correct
 
 ```
 
-### Full Skeleton
+**Full Skeleton**
 ```
 # Question Title
 optional question description
@@ -88,10 +88,10 @@ optional question description
 ```
 
 -----------
-## <ins>Fill in the Blanks</ins> [(↑)](#question-types)
+## <ins>Fill in the Blanks</ins>
 These require numbers, not dashes, as bullets.
 
-### Basic Example
+**Basic Example**
 ```
 # The [] is the powerhouse of the [].
 
@@ -110,8 +110,8 @@ optional question description
 ```
 
 -----------
-## <ins>Match</ins> [(↑)](#question-types)
-### Basic Example
+## <ins>Match</ins>
+**Basic Example**
 ```
 # Match the penguins to their homes:
 
@@ -132,14 +132,14 @@ optional question description
 ```
 
 -----------
-## <ins>Essay</ins> [(↑)](#question-types)
+## <ins>Essay</ins>
 Essay quesions have optional 'placeholders' instead of descriptions.
-### Basic Example
+**Basic Example**
 ```
 # Write 400 words on the history of Speed Garage.
 ```
 
-### Full Skeleton
+**Full Skeleton**
 ```
 # Question Title
 optional question placeholder
