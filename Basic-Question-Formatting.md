@@ -14,12 +14,12 @@ Files consist of questions separated by one blank line:
 # Question Types
 This program can create 6 different question types:
 
-- [Multiple Choice](#multiple-choice-)
-- [True/False](#truefalse-)
-- [Numeric](#numeric-)
-- [Fill in the Blanks](#fill-in-the-blanks-)
-- [Match](#match-)
-- [Essay](#essay-)
+- [Multiple Choice](#multiple-choice)
+- [True/False](#truefalse)
+- [Numeric](#numeric)
+- [Fill in the Blanks](#fill-in-the-blanks)
+- [Match](#match)
+- [Essay](#essay)
 
 -----------
 ## <ins>Multiple Choice</ins>
