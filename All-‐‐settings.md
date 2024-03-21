@@ -44,7 +44,7 @@ If provided directory doesn't exist, a new one will be created.
 |---|
 
 Shows full error with an unknown error occurs:
-![example of debug flag](debug_example.png)
+![](https://github.com/lewisforbes/Quiz-Whiz/blob/main/docs/images/debug_example.png)
 
 ## No Colour Mode
 |optional|
