@@ -18,7 +18,8 @@ Users new to command line programs are recommended to complete the short [exampl
 Full documentation is found in the sidebar.
 
 ## Example
-For those simply curious of the program's capabilities, here's an over
+For those simply curious of the program's capabilities, here's an overview.
+
 At its simplist, the program is run through the command line as follows:
 
 `python3 main.py InputFilepath --OutputType`
