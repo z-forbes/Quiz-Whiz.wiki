@@ -10,7 +10,7 @@ Summary:
 3. Run `python3 main.py` to install dependancies.
 4. If you see `All installation requirements met.` the program is ready to be used!
 
-[Full installation instructions.](https://github.com/lewisforbes/Quiz-Whiz/wiki/Installation)
+Full installation instructions are found in the sidebar.
 
 # Usage
 Users new to command line programs are recommended to complete the short [example usage walkthrough](docs/run_through.md).
