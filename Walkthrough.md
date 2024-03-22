@@ -1,4 +1,4 @@
-This walkthrough demonstrates how Quiz Whiz can be used to generate a file which can be imported into Moodle.
+This walkthrough demonstrates how Quiz Whiz can be used to generate a file which can be imported into Learn.
 
 ## 1. Look at the example file
 Open the file `docs/example.md` (the file is within the `docs` folder). It should look like this:
