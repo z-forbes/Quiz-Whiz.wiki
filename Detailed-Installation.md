@@ -7,7 +7,7 @@ Run ``python3 --version``. If you get an "comand not found" error, [install Pyth
 Run ``pip --version``. If you get an "comand not found" error, [install Pip](https://pypi.org/project/pip/) and ensure it's on Path.
 
 ## 2. Download the program
-Either:
+Do one of following:
 - [Download directly](https://github.com/lewisforbes/Quiz-Whiz/archive/refs/heads/main.zip) **and** unzip the files.
 - Use Git clone.
 
