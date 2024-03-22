@@ -8,7 +8,8 @@ Open the file `docs/example.md` (the file is within the `docs` folder). It shoul
 This file contains quiz questions. When using the program, you will write your own file of this format.
 
 ## 2. Construct the command
-The basic command format is `python3 main.py InputFilepath --OutputType`. Because we are importing to Learn, we change `--OutputType` to `--learn`:
+The basic command format is `python3 main.py InputFilepath --OutputType`. \
+Because we are importing to Learn, we change `--OutputType` to `--learn`:
 
 `python3 main.py docs/example.md --learn`
 
