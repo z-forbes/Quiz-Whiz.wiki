@@ -19,11 +19,8 @@ If you get a ``No such file or directory`` error, you do not have the correct fo
 
 Follow instructions to install required dependencies:
 
-- If the required Pip packages are not installed, the program will prompt you to install them. Type `yes` to proceed.
-- If Pandoc[^1] is not installed, the program will ask you to install it. Type `yes` to proceed.
-
-[^1]: Installing [Pandoc](https://pandoc.org/) this way installs it for use only in this program, not system wide. It is fully uninstalled by deleting the folder containing the program's code.
-
+- If the required Pip packages are not already installed, the program will prompt you to install them. Type `yes` to proceed.
+- If Pandoc is not already installed, the program will ask you to install it. Type `yes` to proceed.
 
 ## 4. Check installation was succesful.
 The program is installed when the following message occurs after runnning `python3 main.py`:
