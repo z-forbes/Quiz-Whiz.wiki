@@ -44,7 +44,7 @@ If provided directory doesn't exist, a new one will be created.
 |---|
 
 Shows full error with an unknown error occurs:
-![](https://github.com/lewisforbes/Quiz-Whiz/blob/main/docs/images/debug_example.png)
+![](https://github.com/lewisforbes/Quiz-Whiz/blob/main/assets/images/debug_example.png)
 
 ## No Colour Mode
 |optional|
@@ -57,7 +57,7 @@ Prevents colour from being outputted to the terminal.
 |---|
 
 Supresses all of the program's outputs apart from the last 'success' message:
-![example of program running with and without the quiet flag](https://github.com/lewisforbes/Quiz-Whiz/blob/main/docs/images/quiet_example.png)
+![example of program running with and without the quiet flag](https://github.com/lewisforbes/Quiz-Whiz/blob/main/assets/images/quiet_example.png)
 
 ## Add/Remove Nums
 |optional, mutually exclusive|
@@ -66,4 +66,4 @@ Supresses all of the program's outputs apart from the last 'success' message:
 `--add_nums` adds comments containing question numbers as understood by the program. Can be helpful when identifying errors. \
 `--remove_nums` removes these comments.
 
-See [`add_nums_example.md`](add_nums_example.md) for an example of these comments.
+See [`https://github.com/lewisforbes/Quiz-Whiz/blob/main/assets/add_nums_example.md`](add_nums_example.md) for an example of these comments.
