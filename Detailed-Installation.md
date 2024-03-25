@@ -36,4 +36,4 @@ Run `python3 main.py -h` for usage information.
 ```
 
 ## Next steps
-Once the program has been installed, follow the [walkthrough](/walkthrough) to learn how to use it. 
+Once the program has been installed, follow the [walkthrough](https://github.com/lewisforbes/Quiz-Whiz/wiki/Walkthrough) to learn how to use it. 
