@@ -11,9 +11,11 @@ Do one of following:
 - [Download directly](https://github.com/lewisforbes/Quiz-Whiz/archive/refs/heads/main.zip) **and** unzip the files.
 - Use Git clone.
 
-## 3. Install dependencies
-Open the unzipped folder in the terminal ([windows instructions](https://www.wikihow.com/Open-a-Folder-in-Cmd)). 
+## 3. Open folder in terminal
+Open the unzipped folder in the terminal ([windows instructions](https://www.wikihow.com/Open-a-Folder-in-Cmd)). The path of the folder will end in `Quiz-Whiz-main`.
 
+
+## 4. Install dependencies
 Run ``python3 main.py``. 
 If you get a ``No such file or directory`` error, you do not have the correct folder open in the terminal.
 
