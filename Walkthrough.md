@@ -47,5 +47,6 @@ It can be uploaded to Learn using their [instructions](https://help.blackboard.c
 ## Next steps
 These links are also available in the sidebar to the right.
 
-- [Learn how to format questions](https://github.com/lewisforbes/Quiz-Whiz/wiki/Basic-Question-Formatting)
-- [Learn how to construct commands](https://github.com/lewisforbes/Quiz-Whiz/wiki/All-%E2%80%90%E2%80%90settings)
+- Learn how to format all questions ([Basic Question Formatting](https://github.com/lewisforbes/Quiz-Whiz/wiki/Basic-Question-Formatting))
+- Learn how to construct commands ([All --settings](https://github.com/lewisforbes/Quiz-Whiz/wiki/All-%E2%80%90%E2%80%90settings))
+- Learn how to include images, code, control properties in Moodle and more ([Advanced Formatting & Properties](https://github.com/lewisforbes/Quiz-Whiz/wiki/Advanced-Formatting-&-Properties))
