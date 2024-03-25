@@ -43,3 +43,9 @@ Rerun `python3 main.py assets/example_input.md --learn`. There should now be no 
 The program created a new file which can be imported to learn. Its filepath is `output/LEARN_example_input.txt`.
 
 It can be uploaded to Learn using their [instructions](https://help.blackboard.com/Learn/Instructor/Ultra/Tests_Pools_Surveys/Reuse_Questions/Upload_Questions).
+
+## Next steps
+These links are also available in the sidebar to the right.
+
+- [Learn how to format questions](https://github.com/lewisforbes/Quiz-Whiz/wiki/Basic-Question-Formatting)
+- [Learn how to construct commands](https://github.com/lewisforbes/Quiz-Whiz/wiki/All-%E2%80%90%E2%80%90settings)
