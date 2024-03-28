@@ -8,7 +8,7 @@ Run ``pip --version``. If you get an "comand not found" error, [install Pip](htt
 
 ## 2. Download the program
 Do one of following:
-- [Download directly](https://github.com/lewisforbes/Quiz-Whiz/archive/refs/heads/main.zip) **and** unzip the files.
+- [Download directly](https://github.com/lewisforbes/Quiz-Whiz/archive/refs/heads/main.zip) and extract the files.
 - Use Git clone.
 
 ## 3. Open folder in terminal
