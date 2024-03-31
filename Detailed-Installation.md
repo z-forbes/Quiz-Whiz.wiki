@@ -33,6 +33,7 @@ The program is installed when the following message occurs after runnning `pytho
 All installation requirements met.
 ----------------------------------
 Run `python3 main.py -h` for usage information.
+Run `python3 main.py assets/example_input.md --learn` for example usage.
 ```
 
 ## Next steps
