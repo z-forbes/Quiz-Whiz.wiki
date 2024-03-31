@@ -12,7 +12,7 @@ Do one of following:
 - Use Git clone.
 
 ## 3. Open folder in terminal
-Open the unzipped folder in the terminal ([windows instructions](https://www.wikihow.com/Open-a-Folder-in-Cmd)). The path of the folder will end in `Quiz-Whiz-main`.
+Open the unzipped folder in the terminal ([windows instructions](https://www.wikihow.com/Open-a-Folder-in-Cmd)). The path of the folder will end in `Quiz-Whiz-main` or `Quiz Whiz`.
 
 
 ## 4. Install dependencies
