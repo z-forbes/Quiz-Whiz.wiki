@@ -75,7 +75,7 @@ See [`add_nums_example.md`](https://github.com/lewisforbes/Quiz-Whiz/blob/main/a
 |optional|
 |---|
 
-Write terminal output to HTML file with headings. Two files store the log: `console_recent.html` contains the most recent execution and `console_full.html` contains full execution history.
+Write terminal output to HTML file with headings. Two files store the log: `console_recent.html` contains the most recent execution and `console_full.html` contains full execution history. [Here is an example of `console_recent.html`](https://github.com/lewisforbes/Quiz-Whiz/blob/main/assets/console_recent.html).
 
 ## Basic
 |optional|
