@@ -81,4 +81,5 @@ Write terminal output to HTML file with headings. Two files store the log: `cons
 |optional|
 |---|
 
-Writes all terminal output in plaintext with no formatting.
+Writes all terminal output in plaintext with no formatting. Example:
+![](https://github.com/lewisforbes/Quiz-Whiz/blob/main/assets/images/basic_example.png)
