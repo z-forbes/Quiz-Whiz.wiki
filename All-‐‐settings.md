@@ -4,7 +4,8 @@ python3 main.py path/to/input
                 [--moodle] [--learn] [--file EXT [EXT ...]]   <-- at least one required
                 [--output path/to/output/directory]
                 [--debug] [--no_colour] [--quiet]
-                [--add_nums | --remove_nums] 
+                [--add_nums | --remove_nums]
+                [--log-to-file] [--basic]
 ```
 
 For more information on the arguments:
@@ -15,6 +16,8 @@ For more information on the arguments:
 - [`--no_colour`](#no-colour-mode)
 - [`--quiet`](#quiet-mode)
 - [`--add_nums`, `--remove_nums`](#addremove-nums)
+- [`--log-to-file`](#log-to-file)
+- [`--basic`](#basic)
 
 ## Input Path
 
@@ -67,3 +70,15 @@ Supresses all of the program's outputs apart from the last 'success' message:
 `--remove_nums` removes these comments.
 
 See [`add_nums_example.md`](https://github.com/lewisforbes/Quiz-Whiz/blob/main/assets/add_nums_example.md) for an example of these comments.
+
+## Log to File
+|optional|
+|---|
+
+Write terminal output to HTML file with headings. Two files store the log: `console_recent.html` contains the most recent execution and `console_full.html` contains full execution history.
+
+## Basic
+|optional|
+|---|
+
+Writes all terminal output in plaintext with no formatting.
