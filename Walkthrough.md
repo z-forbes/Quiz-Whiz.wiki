@@ -1,7 +1,7 @@
 This walkthrough demonstrates how Quiz Whiz can be used to generate a file which can be imported into Learn.
 
 ## 1. Look at the example file
-Open the file `assets/example.md` (the file is within the `assets` folder). It should look like this:
+Open the file `assets/example_input.md` (the file is within the `assets` folder). It should look like this:
 
 <img src='https://github.com/lewisforbes/Quiz-Whiz/blob/main/assets/images/example_input.png' width='50%'>
 
@@ -11,7 +11,7 @@ This file contains quiz questions. When using the program, you will write your o
 The basic command format is `python3 main.py InputFilepath --OutputType`. \
 Because we are importing to Learn, we change `--OutputType` to `--learn`:
 
-`python3 main.py assets/example.md --learn`
+`python3 main.py assets/example_input.md --learn`
 
 ## 3. Run the command 
 1. Open the program folder in the terminal ([instructions](https://www.wikihow.com/Open-a-Folder-in-Cmd))
